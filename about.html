@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="w3.css">
+<body>
+ 
+<div class="w3-container w3-black">
+<img align=left src="images/logo.png" width="6%"><h1>&nbsp;Carter Angelo Art Gallery</h1> 
+<p>Art its finest</p> 
+</div>
+<div class="topnav" id="myTopnav">
+<a href="index.html">Home</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+<a href="expo.html">Exhibition</a>
+<a class="active" href="about.html">About</a>
+
+<a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+</div>
+ 
+<div class="w3-container" >
+<h2>Welcome to Carter Angelo Art Gallery</h2>
+ 
+</div>
+<div class="w3-row-padding">
+ 
+<div class="w3-third">
+<h2>About us</h2>
+
+<p>The Angelo Art Gallery’s collection of paintings spans more than 60 years and styles range from classic to modern. We also hold an exhibition of an up and coming local artist each and every month. Thanks to the budding young talent in our local area these events are always popular. No ticket required just arrive on the day.
+
+The building that houses the gallery opened its doors to the public in 1996 for the Northamptonshire Fine Art Exhibition inspired by the Great Exhibition in London of 1851. In 1996 it became the Angelo Art Gallery.
+
+The Angelo Art Gallery holds the largest collection of work by local talent, showing many of these paintings and sketches alongside loans from other larger galleries.
+</p>
+<p>
+<a class="one" href="http://www.Instagram.com" target="_blank">Instagram</a></p>
+<p>
+<a class="one" href="http://www.TikTok.com" target="_blank">TikTok</a></p>
+<p>
+<a class="one" href="http://www.x.com" target="_blank">Twitter</a></p>
+
+</div>
+ 
+<div class="w3-third">
+<h2>About Artwork </h2>
+
+<p>Karen Rose was born in Oxford in 1956 and lived in South Africa for most of her teenage years before returning to Northampton in 1979. She now paints and holds<br> art classes in Oundle and visits France as often as possible. Karen’s years in South Africa had a profound effect on her work; the sumptuous colours of the landscapes, the skies and the people of the country are reflected in the opulence and vibrancy of her paintings</p> 
+<p>As she explains: “I find everyday life so crowded with irresistible images and impressions I feel almost overwhelmed, it is far more frustrating not attempting to paint all these images<br> than going through the actual process of making them.” Many of her paintings are semi-abstract celebrations of light, texture and colour</p>
+</div>
+
+</div>
+<div> 
+    <iframe width="700" height="315" src="https://www.youtube.com/embed/PDrjxt2tKIs?si=0Arq755ScXbcZNzT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+<!DOCTYPE html>
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  vertical-align: middle;
+}
+
+/* Position the image container (needed to position the left and right arrows) */
+.container {
+  position: relative;
+}
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+}
+
+/* Add a pointer when hovering over the thumbnail images */
+.cursor {
+  cursor: pointer;
+}
+
+/* Next & previous buttons */
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 40%;
+  width: 55%;
+  padding: 16px;
+  margin-top: -50px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* Container for image text */
+.caption-container {
+  text-align: center;
+  background-color: #222;
+  padding: 2px 16px;
+  color: white;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Six columns side by side */
+.column {
+  float: left;
+  width: 16.66%;
+}
+
+/* Add a transparency effect for thumnbail images */
+.demo {
+  opacity: 0.6;
+}
+
+.active,
+.demo:hover {
+  opacity: 1;
+}
+</style>
+<body>
+
+<h2 style="text-align:center">Slideshow Gallery</h2>
+
+<div class="container">
+  <div class="mySlides">
+    <div class="numbertext">1 / 3</div>
+    <img src="images/trees_web.jpg" style="width:50%">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">2 / 3</div>
+    <img src="images/antique_web.jpg" style="width:50%" >
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">3 / 3</div>
+    <img src="images/flowers_web.jpg" style="width:50%">
+  </div>
+    
+  
+    
+  <a class="prev" onclick="plusSlides(-1)">❮</a>
+  <a class="next" onclick="plusSlides(1)">❯</a>
+
+  <div class="caption-container">
+    <p id="caption"></p>
+  </div>
+
+  <div class="row">
+    <div class="column">
+      <img class="demo cursor" src="images/trees_web.jpg" style="width:100%" onclick="currentSlide(1)" alt="The trees">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="images/antique_web.jpg" style="width:100%" onclick="currentSlide(2)" alt="antique">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="images/flowers_web.jpg" style="width:100%" onclick="currentSlide(3)" alt="flower">
+    </div>
+  </div>
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("demo");
+  let captionText = document.getElementById("caption");
+  if (n > slides.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";
+  dots[slideIndex-1].className += " active";
+  captionText.innerHTML = dots[slideIndex-1].alt;
+}
+</script>
+    
+</body>
+</html>
+
+<script>
+function myFunction() {
+    var x = document.getElementById("myTopnav");
+    if (x.className === "topnav") {
+        x.className += " responsive";
+    } else {
+        x.className = "topnav";
+    }
+}
+</script>
+</body>
+</html>
